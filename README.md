@@ -6,6 +6,18 @@ Website resmi **PT Permata Indika Mandiri (PIM Cargo)** — perusahaan kargo dar
 
 ---
 
+## Preview Tampilan
+
+| Hero, Quick Estimate & About | Services, Why Choose PIM & How It Works | Tracking & Testimonials |
+| :---: | :---: | :---: |
+| ![Hero, Quick Estimate, Client Strip, About & Stats](images/Screenshot_20261221-212658.jpg) | ![Services Pager, Why Choose PIM & How It Works](images/Screenshot_20261221-212706.jpg) | ![How It Works, Tracking & Testimonials](images/Screenshot_20261221-212714.jpg) |
+
+| FAQ, Quote Form & Guides | Guides, News & Footer | Navigation Drawer | About Page (`/about`) |
+| :---: | :---: | :---: | :---: |
+| ![FAQ, Quote Form & Guides/News](images/Screenshot_20261221-212719.jpg) | ![Quote Form, Guides/News & Footer](images/Screenshot_20261221-212729.jpg) | ![Navigation Drawer Menu](images/Screenshot_20261221-212737.jpg) | ![About Page](images/Screenshot_20261221-212749.jpg) |
+
+---
+
 ## Fitur Utama
 
 - **26 Halaman Statis (SSG)** — cepat, SEO-friendly, dan siap deploy ke Vercel tanpa konfigurasi tambahan.
@@ -27,6 +39,7 @@ pim-cargo/
 ├── tsconfig.json
 ├── public/
 │   └── images/                 # 32 aset gambar lokal
+├── images/                     # Screenshot preview untuk README.md
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx          # Root layout (Inter, Poppins, Header, Footer, Drawer, LangProvider)
