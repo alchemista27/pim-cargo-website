@@ -1,0 +1,6 @@
+/* News & article pages: larger breadcrumb and headline */
+.phero .crumb{font-size:18px;font-weight:600;color:#D3DCE8;margin-bottom:26px}
+.phero .crumb a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.phero h1{font-size:64px;line-height:1.1}
+@media(max-width:1024px){.phero h1{font-size:48px}}
+@media(max-width:560px){.phero .crumb{font-size:16px}.phero h1{font-size:34px}}
