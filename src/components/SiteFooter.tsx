@@ -38,7 +38,10 @@ export function SiteFooter() {
         </div>
         <p className="legal">
           © 2026 PT Permata Indika Mandiri. <a href="#footer">Privacy</a>{' '}
-          <Link href="/terms">Terms &amp; conditions</Link> <a href="#footer">Accessibility</a>
+          <Link href="/terms">Terms &amp; conditions</Link> <a href="#footer">Accessibility</a>{' '}
+          <a href="https://jauhariandev.my.id" target="_blank" rel="noopener noreferrer">
+            Design by JauharianDev
+          </a>
         </p>
       </div>
     </footer>
