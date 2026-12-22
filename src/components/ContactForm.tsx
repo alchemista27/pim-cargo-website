@@ -3,8 +3,11 @@
 import { useState, type FormEvent } from 'react';
 import { SERVICES_LIST } from '@/data/site';
 import { waSend } from '@/lib/whatsapp';
+import { useSiteUI } from './LangProvider';
 
 export function ContactForm() {
+  const { lang } = useSiteUI();
+  const isId = lang === 'id';
   const [submitted, setSubmitted] = useState(false);
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -26,7 +29,11 @@ export function ContactForm() {
     return (
       <div className="ct-form">
         <p>
-          <b>Thank you! Your message has been sent to our WhatsApp.</b>
+          <b>
+            {isId
+              ? 'Terima kasih! Pesan Anda telah dikirim ke WhatsApp kami.'
+              : 'Thank you! Your message has been sent to our WhatsApp.'}
+          </b>
         </p>
       </div>
     );
@@ -34,39 +41,51 @@ export function ContactForm() {
 
   return (
     <form className="ct-form" onSubmit={onSubmit}>
-      <h3>Send us a message</h3>
+      <h3>{isId ? 'Kirim pesan kepada kami' : 'Send us a message'}</h3>
       <label>
-        Name
+        {isId ? 'Nama' : 'Name'}
         <input name="name" required autoComplete="name" />
       </label>
       <label>
-        Company
+        {isId ? 'Perusahaan' : 'Company'}
         <input name="company" autoComplete="organization" />
       </label>
       <label>
-        WhatsApp number
-        <input name="phone" type="tel" required autoComplete="tel" placeholder="e.g. 0812 3456 7890" />
+        {isId ? 'Nomor WhatsApp' : 'WhatsApp number'}
+        <input
+          name="phone"
+          type="tel"
+          required
+          autoComplete="tel"
+          placeholder={isId ? 'contoh: 0812 3456 7890' : 'e.g. 0812 3456 7890'}
+        />
       </label>
       <label>
-        Needed services
+        {isId ? 'Layanan yang dibutuhkan' : 'Needed services'}
         <select name="svc" defaultValue={SERVICES_LIST[0].title}>
           {SERVICES_LIST.map((service) => (
-            <option key={service.title}>{service.title}</option>
+            <option key={service.title} value={service.title}>
+              {isId ? service.titleId : service.title}
+            </option>
           ))}
-          <option>Other</option>
+          <option value="Other">{isId ? 'Lainnya' : 'Other'}</option>
         </select>
       </label>
       <label>
-        Message
+        {isId ? 'Pesan' : 'Message'}
         <textarea
           name="msg"
           rows={4}
           required
-          placeholder="Origin, destination, cargo and pickup date"
+          placeholder={
+            isId
+              ? 'Asal, tujuan, muatan dan tanggal jemput'
+              : 'Origin, destination, cargo and pickup date'
+          }
         />
       </label>
       <button type="submit" className="btn cta-b big" style={{ width: '100%' }}>
-        Send via WhatsApp
+        {isId ? 'Kirim lewat WhatsApp' : 'Send via WhatsApp'}
       </button>
     </form>
   );

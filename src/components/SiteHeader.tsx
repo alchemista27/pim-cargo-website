@@ -1,36 +1,65 @@
 'use client';
 
 import Link from 'next/link';
-import { SITE_INFO } from '@/data/site';
+import { usePathname } from 'next/navigation';
+import { SITE_INFO, localizeHref } from '@/data/site';
 import { useSiteUI } from './LangProvider';
 
+function toAlternateHref(pathname: string, targetLang: 'id' | 'en'): string {
+  const clean = pathname || '/';
+  if (targetLang === 'en') {
+    if (clean === '/en' || clean.startsWith('/en/')) return clean;
+    return clean === '/' ? '/en' : `/en${clean}`;
+  }
+  // targetLang === 'id'
+  if (clean === '/en') return '/';
+  if (clean.startsWith('/en/')) return clean.slice(3) || '/';
+  return clean;
+}
+
 export function SiteHeader() {
-  const { lang, toggleLang, menuOpen, toggleMenu } = useSiteUI();
+  const { lang, menuOpen, toggleMenu } = useSiteUI();
+  const pathname = usePathname();
+  const idHref = toAlternateHref(pathname, 'id');
+  const enHref = toAlternateHref(pathname, 'en');
 
   return (
     <header className="nav" id="top">
       <div className="wrap nav-in">
-        <Link className="logo" href="/">
-          <img className="brand" src={SITE_INFO.logoSrc} alt={SITE_INFO.brandName} />
+        <Link className="logo" href={localizeHref('/', lang)}>
+          <img
+            className="brand"
+            src={SITE_INFO.logoSrc}
+            alt={SITE_INFO.brandName}
+            width={799}
+            height={293}
+          />
         </Link>
         <div className="navr">
-          <button
-            type="button"
-            className="lang"
-            aria-label="Ganti bahasa / Change language"
-            onClick={toggleLang}
-          >
-            <span data-l="en" className={lang === 'en' ? 'on' : undefined}>
+          <nav className="lang" aria-label="Ganti bahasa / Change language">
+            <Link
+              href={enHref}
+              data-l="en"
+              hrefLang="en"
+              className={lang === 'en' ? 'on' : undefined}
+              aria-current={lang === 'en' ? 'page' : undefined}
+            >
               EN
-            </span>
-            <span data-l="id" className={lang === 'id' ? 'on' : undefined}>
+            </Link>
+            <Link
+              href={idHref}
+              data-l="id"
+              hrefLang="id-ID"
+              className={lang === 'id' ? 'on' : undefined}
+              aria-current={lang === 'id' ? 'page' : undefined}
+            >
               ID
-            </span>
-          </button>
+            </Link>
+          </nav>
           <button
             type="button"
             className="burger"
-            aria-label="Open menu"
+            aria-label={lang === 'id' ? 'Buka menu' : 'Open menu'}
             aria-expanded={menuOpen}
             onClick={toggleMenu}
           >

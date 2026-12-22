@@ -2,18 +2,21 @@
 
 import { useState, type FormEvent } from 'react';
 import { waSend } from '@/lib/whatsapp';
+import { useSiteUI } from './LangProvider';
 
 const BUSINESS_TYPES = [
-  'Manufacturer',
-  'Retail',
-  'Construction',
-  'Mining',
-  'Agriculture',
-  'Distributor / logistics',
-  'Other',
+  { en: 'Manufacturer', id: 'Manufaktur' },
+  { en: 'Retail', id: 'Ritel' },
+  { en: 'Construction', id: 'Konstruksi' },
+  { en: 'Mining', id: 'Pertambangan' },
+  { en: 'Agriculture', id: 'Pertanian' },
+  { en: 'Distributor / logistics', id: 'Distributor / logistik' },
+  { en: 'Other', id: 'Lainnya' },
 ];
 
 export function B2BEnrollForm() {
+  const { lang } = useSiteUI();
+  const isId = lang === 'id';
   const [submitted, setSubmitted] = useState(false);
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -37,7 +40,11 @@ export function B2BEnrollForm() {
     return (
       <div className="ct-form" id="daftar">
         <p>
-          <b>Thank you! Your request has been sent to our WhatsApp.</b>
+          <b>
+            {isId
+              ? 'Terima kasih! Permintaan Anda telah dikirim ke WhatsApp kami.'
+              : 'Thank you! Your request has been sent to our WhatsApp.'}
+          </b>
         </p>
       </div>
     );
@@ -45,17 +52,18 @@ export function B2BEnrollForm() {
 
   return (
     <form className="ct-form" id="daftar" onSubmit={onSubmit}>
-      <h3>Open a business account with Us</h3>
+      <h3>{isId ? 'Buka akun bisnis bersama kami' : 'Open a business account with Us'}</h3>
       <p className="ct-note">
-        Tell us about your company. Our corporate sales team will reply on WhatsApp to set up your
-        account and rates.
+        {isId
+          ? 'Ceritakan tentang perusahaan Anda. Tim penjualan korporat kami akan membalas di WhatsApp untuk mengatur akun dan tarif.'
+          : 'Tell us about your company. Our corporate sales team will reply on WhatsApp to set up your account and rates.'}
       </p>
       <label>
-        First Name
+        {isId ? 'Nama depan' : 'First Name'}
         <input name="first" required autoComplete="given-name" />
       </label>
       <label>
-        Last Name
+        {isId ? 'Nama belakang' : 'Last Name'}
         <input name="last" required autoComplete="family-name" />
       </label>
       <label>
@@ -63,27 +71,35 @@ export function B2BEnrollForm() {
         <input name="email" type="email" required autoComplete="email" />
       </label>
       <label>
-        Phone (WhatsApp)
-        <input name="phone" type="tel" required autoComplete="tel" placeholder="e.g. 0812 3456 7890" />
+        {isId ? 'Telepon (WhatsApp)' : 'Phone (WhatsApp)'}
+        <input
+          name="phone"
+          type="tel"
+          required
+          autoComplete="tel"
+          placeholder={isId ? 'contoh: 0812 3456 7890' : 'e.g. 0812 3456 7890'}
+        />
       </label>
       <label>
-        Business Name
+        {isId ? 'Nama bisnis' : 'Business Name'}
         <input name="biz" required autoComplete="organization" />
       </label>
       <label>
-        Business Type
-        <select name="type" required defaultValue={BUSINESS_TYPES[0]}>
+        {isId ? 'Jenis bisnis' : 'Business Type'}
+        <select name="type" required defaultValue={BUSINESS_TYPES[0].en}>
           {BUSINESS_TYPES.map((t) => (
-            <option key={t}>{t}</option>
+            <option key={t.en} value={t.en}>
+              {isId ? t.id : t.en}
+            </option>
           ))}
         </select>
       </label>
       <label>
-        Website (optional)
+        {isId ? 'Situs web (opsional)' : 'Website (optional)'}
         <input name="web" type="url" placeholder="https://" />
       </label>
       <button type="submit" className="btn cta-b big" style={{ width: '100%' }}>
-        Submit
+        {isId ? 'Kirim' : 'Submit'}
       </button>
     </form>
   );

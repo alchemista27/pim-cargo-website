@@ -2,13 +2,16 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { SERVICES_LIST } from '@/data/site';
+import { SERVICES_LIST, localizeHref } from '@/data/site';
+import { useSiteUI } from './LangProvider';
 
 function getPerPage(width: number) {
   return width <= 560 ? 2 : width <= 900 ? 6 : 3;
 }
 
 export function HomeServicesPager() {
+  const { lang } = useSiteUI();
+  const isId = lang === 'id';
   const [perPage, setPerPage] = useState(3);
   const [cur, setCur] = useState(0);
 
@@ -38,24 +41,24 @@ export function HomeServicesPager() {
           <Link
             key={service.href}
             className="svc"
-            href={service.href}
+            href={localizeHref(service.href, lang)}
             style={i >= start && i < end ? undefined : { display: 'none' }}
           >
             <i>{service.num}</i>
-            <h3>{service.title}</h3>
-            <p>{service.description}</p>
+            <h3>{isId ? service.titleId : service.title}</h3>
+            <p>{isId ? service.descriptionId : service.description}</p>
             <em>→</em>
           </Link>
         ))}
       </div>
       {totalPages > 1 && (
-        <nav className="spager" aria-label="Services pages">
+        <nav className="spager" aria-label={isId ? 'Halaman layanan' : 'Services pages'}>
           {Array.from({ length: totalPages }, (_, pageIdx) => (
             <button
               key={pageIdx}
               type="button"
               className="spg"
-              aria-label={`Page ${pageIdx + 1}`}
+              aria-label={isId ? `Halaman ${pageIdx + 1}` : `Page ${pageIdx + 1}`}
               aria-current={pageIdx === safeCur ? 'true' : undefined}
               onClick={() => setCur(pageIdx)}
             />

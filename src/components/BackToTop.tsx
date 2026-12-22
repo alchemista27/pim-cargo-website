@@ -1,8 +1,10 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { useSiteUI } from './LangProvider';
 
 export function BackToTop() {
+  const { lang } = useSiteUI();
   const [show, setShow] = useState(false);
 
   useEffect(() => {
@@ -13,7 +15,11 @@ export function BackToTop() {
   }, []);
 
   return (
-    <a className={`totop${show ? ' show' : ''}`} href="#top" aria-label="Back to top">
+    <a
+      className={`totop${show ? ' show' : ''}`}
+      href="#top"
+      aria-label={lang === 'id' ? 'Kembali ke atas' : 'Back to top'}
+    >
       <svg
         viewBox="0 0 24 24"
         fill="none"
