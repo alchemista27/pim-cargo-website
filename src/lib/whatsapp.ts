@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '628111031019';
+export const WHATSAPP_NUMBER = '6281111927989';
 
 export function waSend(lines: string[]): void {
   if (typeof window === 'undefined') return;

@@ -9,8 +9,8 @@ export const SITE_INFO = {
   brandName: 'PT Permata Indika Mandiri',
   defaultTitle: 'PIM Cargo - a sturdy, trusted land freight company',
   tagline: 'PT Permata Indika Mandiri — a sturdy, trusted land freight company.',
-  phoneDisplay: '0811-1031-019',
-  phoneHref: 'tel:+628111031019',
+  phoneDisplay: '0811-1192-7989',
+  phoneHref: 'tel:+6281111927989',
   email: 'CS@permataindika.com',
   address:
     'Green Lake View Apartemen C1170, Jl. Dewi Sartika H. Sueb No. 28, RT 003/RW 001, Cipayung, Ciputat, Kota Tangerang Selatan, Banten',

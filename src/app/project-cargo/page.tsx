@@ -104,7 +104,7 @@ export default function ProjectCargoPage() {
     <div>
      <p className="eyebrow">FAQ</p>
      <h2>Common questions about project cargo.</h2>
-     <a className="btn" href="tel:+628111031019">Call 0811-1031-019</a>
+     <a className="btn" href="tel:+6281111927989">Call 0811-1192-7989</a>
     </div>
     <div className="faq-w">
      <details open>

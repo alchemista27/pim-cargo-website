@@ -94,7 +94,7 @@ export default function TermsPage() {
       <div className="num">Section 12</div>
       <h2>Governing law and contact</h2>
       <p>These terms are governed by the laws of the Republic of Indonesia.</p>
-      <p>For questions about these terms, contact us at CS@permataindika.com or call 0811-1031-019.</p>
+      <p>For questions about these terms, contact us at CS@permataindika.com or call 0811-1192-7989.</p>
      </div>
     </div>
    </div>

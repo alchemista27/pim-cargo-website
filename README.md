@@ -22,7 +22,7 @@ Website resmi **PT Permata Indika Mandiri (PIM Cargo)** — perusahaan kargo dar
 
 - **26 Halaman Statis (SSG)** — cepat, SEO-friendly, dan siap deploy ke Vercel tanpa konfigurasi tambahan.
 - **Dwibahasa EN ↔ ID** — toggle bahasa di header dengan persistensi `localStorage` lintas halaman (`751` entri kamus di `src/data/lang-dict.ts`).
-- **Form Terintegrasi WhatsApp** — Quick Estimate di Hero, Quote Form di Home, B2B Cargo Enrollment, dan Contact Form mengarah langsung ke WhatsApp (`0811-1031-019`).
+- **Form Terintegrasi WhatsApp** — Quick Estimate di Hero, Quote Form di Home, B2B Cargo Enrollment, dan Contact Form mengarah langsung ke WhatsApp (`0811-1192-7989`).
 - **Services Pager & Stats Counter** — grid layanan berhalaman responsif (3 desktop / 6 tablet / 2 mobile) dan animasi angka count-up.
 - **Katalog Berita & Panduan** — filter kategori berbasis chips dan pencarian artikel secara real-time di `/news`.
 - **Navigasi Drawer & Responsif** — menu drawer slide-in dengan tombol `Escape` dan layout responsif desktop, tablet, serta mobile.

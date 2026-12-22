@@ -15,7 +15,7 @@ export default function ContactPage() {
     <h1>Talk to the team that looks after your cargo.</h1>
     <p className="lead">Tell us what you are moving and where. We reply on WhatsApp during office hours, and our dispatch desk runs 24/7 for shipments already on the road.</p>
     <div className="row">
-     <a className="btn cta-b big" href="https://wa.me/628111031019" target="_blank" rel="noopener">Chat on WhatsApp</a> <a className="btn ghost big" href="tel:+628111031019">Call 0811-1031-019</a>
+     <a className="btn cta-b big" href="https://wa.me/6281111927989" target="_blank" rel="noopener">Chat on WhatsApp</a> <a className="btn ghost big" href="tel:+6281111927989">Call 0811-1192-7989</a>
     </div>
    </div>
   </section>
@@ -28,7 +28,7 @@ export default function ContactPage() {
       <div>
        <dt>WhatsApp &amp; phone</dt>
        <dd>
-        <a href="tel:+628111031019">0811-1031-019</a>
+        <a href="tel:+6281111927989">0811-1192-7989</a>
        </dd>
       </div>
       <div>

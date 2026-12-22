@@ -173,7 +173,7 @@ export default function HomePage() {
      <p className="eyebrow">FAQ</p>
      <h2>Frequently asked questions.</h2>
      <p className="lead">Need an answer now?</p>
-     <a className="btn" href="tel:+628111031019">Call 0811-1031-019</a>
+     <a className="btn" href="tel:+6281111927989">Call 0811-1192-7989</a>
     </div>
     <div className="faq">
      <details open>

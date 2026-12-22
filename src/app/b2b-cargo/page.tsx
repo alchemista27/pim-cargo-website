@@ -16,7 +16,7 @@ export default function B2bCargoPage() {
      <h1>Freight planned for businesses that ship every week.</h1>
      <p className="lead">Contract rates, dedicated routes and one account coordinator for your company's regular shipments, with updates from pickup until proof of delivery.</p>
      <div className="row">
-      <a className="btn cta-b big" href="#daftar">Enroll your business</a> <a className="btn ghost big" href="https://wa.me/628111031019" target="_blank" rel="noopener">Chat with sales</a>
+      <a className="btn cta-b big" href="#daftar">Enroll your business</a> <a className="btn ghost big" href="https://wa.me/6281111927989" target="_blank" rel="noopener">Chat with sales</a>
      </div>
     </div>
     <B2BEnrollForm />
@@ -103,7 +103,7 @@ export default function B2bCargoPage() {
      <p>Email: <a href="mailto:CS@permataindika.com">CS@permataindika.com</a></p>
     </div>
     <div className="row">
-     <a className="btn cta-b big" href="https://wa.me/628111031019" target="_blank" rel="noopener">Chat on WhatsApp</a> <a className="btn ghost big" href="tel:+628111031019">Call 0811-1031-019</a>
+     <a className="btn cta-b big" href="https://wa.me/6281111927989" target="_blank" rel="noopener">Chat on WhatsApp</a> <a className="btn ghost big" href="tel:+6281111927989">Call 0811-1192-7989</a>
     </div>
    </div>
   </section>
