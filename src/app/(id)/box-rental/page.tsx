@@ -11,7 +11,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Sewa box untuk barang kering dan kemasan. | PIM Cargo",
   description: "Truk box tertutup non-refrigerated untuk muatan berpalet dan kemasan, disewa harian, mingguan atau per proyek.",
   lang: 'id',
-  image: "/images/sewa-truk-box-tertutup.webp",
+  image: "/images/foto-revisi-box-rental.webp",
   type: "website",
 });
 
@@ -20,7 +20,7 @@ export default function BoxRentalIdPage() {
     <>
       <JsonLd data={buildBreadcrumbSchema([{"name":"Home<","path":"/box-rental"},{"name":"a>","path":"/box-rental"},{"name":"Services<","path":"/box-rental"},{"name":"a>","path":"/box-rental"},{"name":"Sewa Box","path":"/box-rental"}], 'id')} />
       <JsonLd data={buildFaqSchema([{"question":"Kapan box non-refrigerated sudah cukup?","answer":"Saat barang Anda tidak perlu suhu tertentu selama pengangkutan."},{"question":"Bisakah sewa untuk satu hari?","answer":"Ya. Sewa harian tersedia, tergantung ketersediaan."},{"question":"Apakah sopir sudah termasuk?","answer":"Tanyakan saat Anda memesan. Kami bisa mengatur satu dengan truknya."}])} />
-      <JsonLd data={buildServiceSchema({ name: "Sewa box untuk barang kering dan kemasan.", description: "Truk box tertutup non-refrigerated untuk muatan berpalet dan kemasan, disewa harian, mingguan atau per proyek.", path: "/box-rental", lang: 'id', image: "/images/sewa-truk-box-tertutup.webp" })} />
+      <JsonLd data={buildServiceSchema({ name: "Sewa box untuk barang kering dan kemasan.", description: "Truk box tertutup non-refrigerated untuk muatan berpalet dan kemasan, disewa harian, mingguan atau per proyek.", path: "/box-rental", lang: 'id', image: "/images/foto-revisi-box-rental.webp" })} />
       <section className="phero">
    <div className="wrap phero-in">
     <div>
@@ -32,7 +32,7 @@ export default function BoxRentalIdPage() {
       <Link className="btn cta-b big" href="/#quote">Minta penawaran</Link><Link className="btn ghost big" href="/services">Semua layanan</Link>
      </div>
     </div>
-    <img src="/images/sewa-truk-box-tertutup.webp" alt="Sewa box untuk barang kering dan kemasan." width={1200} height={900} fetchPriority="high" decoding="async" />
+    <img className="box-rental-hero-image" src="/images/foto-revisi-box-rental.webp" alt="Truk box merah mengangkut kargo tertutup" width={1200} height={717} fetchPriority="high" decoding="async" />
    </div>
   </section>
   <section className="sec">

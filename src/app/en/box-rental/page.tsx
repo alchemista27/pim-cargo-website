@@ -11,7 +11,7 @@ export const metadata: Metadata = buildPageMetadata({
   title: "Box rental for dry and packaged goods. | PIM Cargo",
   description: "Enclosed, non-refrigerated box trucks for palletised and packaged cargo, rented by the day, week or project.",
   lang: 'en',
-  image: "/images/sewa-truk-box-tertutup.webp",
+  image: "/images/foto-revisi-box-rental.webp",
   type: "website",
 });
 
@@ -20,7 +20,7 @@ export default function BoxRentalEnPage() {
     <>
       <JsonLd data={buildBreadcrumbSchema([{"name":"Home<","path":"/box-rental"},{"name":"a>","path":"/box-rental"},{"name":"Services<","path":"/box-rental"},{"name":"a>","path":"/box-rental"},{"name":"Box Rental","path":"/box-rental"}], 'en')} />
       <JsonLd data={buildFaqSchema([{"question":"When is a non-refrigerated box enough?","answer":"When your goods do not need a set temperature during transport."},{"question":"Can I rent for a single day?","answer":"Yes. Daily rental is available, subject to availability."},{"question":"Do you include a driver?","answer":"Ask us when you book. We can arrange one with the truck."}])} />
-      <JsonLd data={buildServiceSchema({ name: "Box rental for dry and packaged goods.", description: "Enclosed, non-refrigerated box trucks for palletised and packaged cargo, rented by the day, week or project.", path: "/box-rental", lang: 'en', image: "/images/sewa-truk-box-tertutup.webp" })} />
+      <JsonLd data={buildServiceSchema({ name: "Box rental for dry and packaged goods.", description: "Enclosed, non-refrigerated box trucks for palletised and packaged cargo, rented by the day, week or project.", path: "/box-rental", lang: 'en', image: "/images/foto-revisi-box-rental.webp" })} />
       <section className="phero">
    <div className="wrap phero-in">
     <div>
@@ -32,7 +32,7 @@ export default function BoxRentalEnPage() {
       <Link className="btn cta-b big" href="/en#quote">Request a quote</Link><Link className="btn ghost big" href="/en/services">All services</Link>
      </div>
     </div>
-    <img src="/images/sewa-truk-box-tertutup.webp" alt="Box rental for dry and packaged goods." width={1200} height={900} fetchPriority="high" decoding="async" />
+    <img className="box-rental-hero-image" src="/images/foto-revisi-box-rental.webp" alt="Red box truck carrying enclosed cargo" width={1200} height={717} fetchPriority="high" decoding="async" />
    </div>
   </section>
   <section className="sec">

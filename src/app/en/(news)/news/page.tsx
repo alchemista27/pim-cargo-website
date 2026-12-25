@@ -33,7 +33,7 @@ const NEWS_ITEMS: NewsArticleItem[] = [
     "href": "/article-box-rental",
     "cat": "Box Rental",
     "searchText": "box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load.",
-    "imgSrc": "/images/sewa-truk-box-tertutup.webp",
+    "imgSrc": "/images/foto-revisi-box-rental.webp",
     "imgAlt": "Box rental: when a closed body is the right choice",
     "imgWidth": 1200,
     "imgHeight": 900,

@@ -43,7 +43,7 @@ export default function ServicesEnPage() {
        <h3>Dump Truck Rental</h3>
        <p>CDD and CDL dump trucks for earthwork, haulage and construction projects.</p>
        <span>View details →</span>
-      </div></Link><Link className="scard" href="/en/box-rental"><img src="/images/sewa-truk-box-tertutup.webp" alt="Box Rental" width={1200} height={900} loading="lazy" decoding="async" /> 
+      </div></Link><Link className="scard" href="/en/box-rental"><img src="/images/foto-revisi-box-rental.webp" alt="Box truck for Box Rental" width={1200} height={717} loading="lazy" decoding="async" />
       <div className="b">
        <i>02</i>
        <h3>Box Rental</h3>
@@ -77,7 +77,7 @@ export default function ServicesEnPage() {
       <div className="b">
        <i>07</i>
        <h3>Cargo</h3>
-       <p>Land freight on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p>
+       <p>Land transportation on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p>
        <span>View details →</span>
       </div></Link><Link className="scard" href="/en/project-cargo"><img src="/images/layanan-project-cargo-berat.webp" alt="Project Cargo" width={1200} height={748} loading="lazy" decoding="async" /> 
       <div className="b">

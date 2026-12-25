@@ -30,9 +30,9 @@ export const POPULAR_ROUTES: RouteLandingData[] = [
     estTransitEn: '2–3 days overland transit (depending on loading schedule & weather)',
     heroImg: '/images/armada-truk-jalan-tol-pim.webp',
     heroAltId: 'Armada truk kargo darat rute Jakarta ke Surabaya melalui tol Trans-Jawa',
-    heroAltEn: 'Land freight truck fleet on the Jakarta to Surabaya Trans-Java corridor',
+    heroAltEn: 'Land transportation truck fleet on the Jakarta to Surabaya Trans-Java corridor',
     titleId: 'Jasa Kargo Darat Jakarta – Surabaya',
-    titleEn: 'Jakarta – Surabaya Land Freight',
+    titleEn: 'Jakarta – Surabaya Land Transportation',
     leadId:
       'Pengiriman FTL, LTL, truk box, dan berpendingin melalui koridor tol Trans-Jawa dengan pembaruan status proaktif dan verifikasi PIN di lokasi jemput.',
     leadEn:
@@ -72,7 +72,7 @@ export const POPULAR_ROUTES: RouteLandingData[] = [
     ],
     faqsEn: [
       {
-        question: 'How long does land freight from Jakarta to Surabaya take?',
+        question: 'How long does land transportation from Jakarta to Surabaya take?',
         answer:
           'Standard transit is 2–3 days overland via the Trans-Java toll road, depending on pickup location, unloading schedule, and road conditions.',
       },
@@ -99,7 +99,7 @@ export const POPULAR_ROUTES: RouteLandingData[] = [
     heroAltId: 'Truk box tertutup untuk pengiriman kargo rute Jakarta ke Bandung',
     heroAltEn: 'Enclosed box truck for Jakarta to Bandung freight shipments',
     titleId: 'Jasa Kargo Darat Jakarta – Bandung',
-    titleEn: 'Jakarta – Bandung Land Freight',
+    titleEn: 'Jakarta – Bandung Land Transportation',
     leadId:
       'Pengiriman cepat dan terjadwal untuk ritel, tekstil, peralatan kantor, dan stok gudang antara Jabodetabek dan Bandung Raya.',
     leadEn:
@@ -166,7 +166,7 @@ export const POPULAR_ROUTES: RouteLandingData[] = [
     heroAltId: 'Trailer kontainer di dok muat untuk pengiriman Jakarta ke Semarang',
     heroAltEn: 'Container trailers at the loading dock for Jakarta to Semarang freight',
     titleId: 'Jasa Kargo Darat Jakarta – Semarang',
-    titleEn: 'Jakarta – Semarang Land Freight',
+    titleEn: 'Jakarta – Semarang Land Transportation',
     leadId:
       'Solusi distribusi B2B, pengiriman barang industri, dan sewa armada darat terpercaya untuk rute Jakarta ke Semarang dan Jawa Tengah.',
     leadEn:
@@ -233,7 +233,7 @@ export const POPULAR_ROUTES: RouteLandingData[] = [
     heroAltId: 'Pengiriman kargo jarak jauh dan muatan proyek rute Jakarta ke Medan',
     heroAltEn: 'Long-haul freight and project cargo on the Jakarta to Medan route',
     titleId: 'Jasa Kargo Darat Jakarta – Medan',
-    titleEn: 'Jakarta – Medan Land Freight',
+    titleEn: 'Jakarta – Medan Land Transportation',
     leadId:
       'Pengiriman jarak jauh lintas Jawa–Sumatera dengan perencanaan rute matang, dispatch siaga 24/7, dan satu kontak penanggung jawab.',
     leadEn:

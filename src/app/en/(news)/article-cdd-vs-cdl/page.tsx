@@ -65,7 +65,7 @@ export default function ArticleCddVsCdlEnPage() {
     <p className="eyebrow">Keep reading</p>
     <h2>More from our news.</h2>
     <div className="bgrid">
-     <Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/en/article-box-rental"><img src="/images/sewa-truk-box-tertutup.webp" alt="Box rental: when a closed body is the right choice" width={1200} height={900} loading="lazy" decoding="async" /> 
+     <Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/en/article-box-rental"><img src="/images/foto-revisi-box-rental.webp" alt="Box rental: enclosed box truck for dry goods" width={1200} height={717} loading="lazy" decoding="async" />
       <div className="b">
        <i>Box Rental</i>
        <h3>Box rental: when a closed body is the right choice</h3>

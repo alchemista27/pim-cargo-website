@@ -5,41 +5,17 @@ import { JsonLd } from '@/components/JsonLd';
 import { PopularRoutesSection } from '@/components/PopularRoutesSection';
 import { QuickEstimateForm } from '@/components/QuickEstimateForm';
 import { QuoteForm } from '@/components/QuoteForm';
-import { StatsCounter } from '@/components/StatsCounter';
 import { buildFaqSchema } from '@/lib/schema';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
   path: "/",
-  title: "PIM Cargo - a sturdy, trusted land freight company",
-  description: "PT Permata Indika Mandiri delivers overland freight with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.",
+  title: "PIM Cargo - a sturdy, trusted land transportation company",
+  description: "PT Permata Indika Mandiri delivers overland transportation with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.",
   lang: 'en',
   image: "/images/og-pim-cargo.jpg",
   type: "website",
 });
-
-const PAGE_STATS = [
-  {
-    "value": 98,
-    "suffix": "%",
-    "label": "On-time"
-  },
-  {
-    "value": 240,
-    "suffix": "+",
-    "label": "Own fleet"
-  },
-  {
-    "value": 24,
-    "suffix": "/7",
-    "label": "Dispatch on standby"
-  },
-  {
-    "value": 12,
-    "suffix": "M",
-    "label": "Km driven per year"
-  }
-];
 
 export default function HomeEnPage() {
   return (
@@ -48,9 +24,9 @@ export default function HomeEnPage() {
       <section className="hero">
    <div className="wrap hero-in">
     <div>
-     <p className="eyebrow">Land freight · All of Indonesia</p>
+     <p className="eyebrow">Land transportation · All of Indonesia</p>
      <h1>Your shipments arrive on time, without the drama.</h1>
-     <p className="lead">PT Permata Indika Mandiri delivers overland freight with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.</p>
+     <p className="lead">PT Permata Indika Mandiri delivers overland transportation with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.</p>
      <div className="row">
       <a className="btn cta-b big" href="#quote">Request a quote</a><Link className="btn ghost big" href="/en/services">View our routes</Link>
      </div>
@@ -73,12 +49,11 @@ export default function HomeEnPage() {
     </div>
     <div>
      <p className="eyebrow">About PIM</p>
-     <h2>Land freight built around your cargo.</h2>
+     <h2>Land transportation built around your cargo.</h2>
      <p className="lead">We run our own fleet with coordinated dispatch, status updates you can act on right away, and pickup verification with a unique PIN for every shipment.</p>
      <Link className="btn" href="/en/about">Learn more about us</Link>
     </div>
    </div>
-   <StatsCounter items={PAGE_STATS} />
    </section>
   <section id="services" className="sec alt">
    <div className="wrap">

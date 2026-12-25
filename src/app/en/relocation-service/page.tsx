@@ -148,7 +148,7 @@ export default function RelocationServiceEnPage() {
       <p>Engine, hydraulic and gear lubricants supplied for dump truck fleets, with scheduled reorders.</p> 
       <em>→</em></Link><Link className="svc" href="/en/cargo"><i>07</i> 
       <h3>Cargo</h3> 
-      <p>Land freight on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p> 
+      <p>Land transportation on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p>
       <em>→</em></Link>
     </div>
    </div>

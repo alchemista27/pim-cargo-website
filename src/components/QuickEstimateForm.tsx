@@ -1,7 +1,6 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { SERVICES_LIST } from '@/data/site';
 import { waSend } from '@/lib/whatsapp';
 import { useSiteUI } from './LangProvider';
 
@@ -11,7 +10,7 @@ export function QuickEstimateForm() {
   const [from, setFrom] = useState('Jakarta');
   const [to, setTo] = useState('Surabaya');
   const [weight, setWeight] = useState('1000');
-  const [svc, setSvc] = useState(SERVICES_LIST[0].title);
+  const [svc, setSvc] = useState('');
   const [out, setOut] = useState('');
 
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
@@ -79,13 +78,13 @@ export function QuickEstimateForm() {
       </label>
       <label>
         {isId ? 'Layanan yang dibutuhkan' : 'Services needed'}
-        <select name="svc" value={svc} onChange={(e) => setSvc(e.target.value)}>
-          {SERVICES_LIST.map((service) => (
-            <option key={service.title} value={service.title}>
-              {isId ? service.titleId : service.title}
-            </option>
-          ))}
-        </select>
+        <input
+          name="svc"
+          value={svc}
+          onChange={(e) => setSvc(e.target.value)}
+          autoComplete="off"
+          placeholder={isId ? 'Tulis layanan yang dibutuhkan' : 'Type the service you need'}
+        />
       </label>
       <button type="submit" className="btn cta-b big" style={{ width: '100%' }}>
         {isId ? 'Hitung estimasi' : 'Calculate estimate'}

@@ -49,7 +49,7 @@ export default function WarehouseServiceEnPage() {
       <li>Receiving, put-away and dispatch</li>
       <li>Stock records you can check</li>
       <li>Pick and pack for outgoing orders</li>
-      <li>Connection to our land freight service</li>
+      <li>Connection to our land transportation service</li>
       <li>Flexible storage periods</li>
      </ul>
     </div>
@@ -145,7 +145,7 @@ export default function WarehouseServiceEnPage() {
       <p>Engine, hydraulic and gear lubricants supplied for dump truck fleets, with scheduled reorders.</p> 
       <em>→</em></Link><Link className="svc" href="/en/cargo"><i>07</i> 
       <h3>Cargo</h3> 
-      <p>Land freight on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p> 
+      <p>Land transportation on our own fleet, with dispatch that keeps you updated from pickup to delivery.</p>
       <em>→</em></Link><Link className="svc" href="/en/project-cargo"><i>08</i> 
       <h3>Project Cargo</h3> 
       <p>Heavy and oversized loads for construction, mining and industrial projects, planned step by step.</p> 

@@ -17,13 +17,13 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://permataind
 export const SITE_INFO = {
   brandName: 'PT Permata Indika Mandiri',
   shortName: 'PIM Cargo',
-  defaultTitle: 'PIM Cargo - a sturdy, trusted land freight company',
+  defaultTitle: 'PIM Cargo - a sturdy, trusted land transportation company',
   defaultTitleId: 'PIM Cargo - Perusahaan Kargo Darat Kokoh & Terpercaya',
   defaultDescription:
-    'PT Permata Indika Mandiri delivers overland freight with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.',
+    'PT Permata Indika Mandiri delivers overland transportation with its own fleet, proactive journey updates, and one contact who looks after your cargo from pickup until it is received.',
   defaultDescriptionId:
     'PT Permata Indika Mandiri mengirim kargo darat ke seluruh Indonesia dengan armada sendiri, pembaruan perjalanan yang proaktif, dan satu kontak yang mengurus muatan Anda dari penjemputan sampai diterima.',
-  tagline: 'PT Permata Indika Mandiri — a sturdy, trusted land freight company.',
+  tagline: 'PT Permata Indika Mandiri — a sturdy, trusted land transportation company.',
   taglineId: 'PT Permata Indika Mandiri — perusahaan kargo darat yang kokoh dan terpercaya.',
   phoneDisplay: '0811-1192-7989',
   phoneE164: '+6281111927989',
@@ -105,7 +105,7 @@ export const SERVICES_LIST: ServiceLink[] = [
     title: 'Cargo',
     titleId: 'Kargo',
     description:
-      'Land freight on our own fleet, with dispatch that keeps you updated from pickup to delivery.',
+      'Land transportation on our own fleet, with dispatch that keeps you updated from pickup to delivery.',
     descriptionId:
       'Kargo darat dengan armada sendiri, dispatch yang terus memberi kabar dari penjemputan sampai pengiriman.',
     href: '/cargo',

@@ -125,7 +125,7 @@ export default function ArticleFclVsLclEnPage() {
        <h3>CDD or CDL dump truck rental: which class fits your project?</h3>
        <p>Tight site or long haul? Higher volume or shorter cycles? Choosing the right dump truck class saves time and money on site.</p>
        <span>Read article →</span>
-      </div></Link><Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/en/article-box-rental"><img src="/images/sewa-truk-box-tertutup.webp" alt="Box rental: when a closed body is the right choice" width={1200} height={900} loading="lazy" decoding="async" /> 
+      </div></Link><Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/en/article-box-rental"><img src="/images/foto-revisi-box-rental.webp" alt="Box rental: enclosed box truck for dry goods" width={1200} height={717} loading="lazy" decoding="async" />
       <div className="b">
        <i>Box Rental</i>
        <h3>Box rental: when a closed body is the right choice</h3>

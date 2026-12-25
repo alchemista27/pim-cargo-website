@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { JsonLd } from '@/components/JsonLd';
-import { StatsCounter } from '@/components/StatsCounter';
 import { buildBreadcrumbSchema } from '@/lib/schema';
 import { buildPageMetadata } from '@/lib/seo';
 
@@ -13,8 +12,6 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/images/armada-truk-jalan-tol-pim.webp",
   type: "website",
 });
-
-const PAGE_STATS = null;
 
 export default function AboutIdPage() {
   return (

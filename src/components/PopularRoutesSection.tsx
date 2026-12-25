@@ -11,7 +11,7 @@ export function PopularRoutesSection({ lang }: { lang: Lang }) {
         <h2>
           {isId
             ? 'Koridor kargo darat utama kami.'
-            : 'Our main overland freight corridors.'}
+            : 'Our main overland transportation corridors.'}
         </h2>
         <div className="grid4">
           {POPULAR_ROUTES.map((route) => (

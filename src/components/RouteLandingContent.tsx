@@ -48,7 +48,7 @@ export function RouteLandingContent({
               {route.origin} – {route.destination}
             </p>
             <p className="eyebrow lt">
-              {isId ? 'Rute Kargo Darat' : 'Overland Freight Lane'} · {route.distanceKm}
+              {isId ? 'Rute Kargo Darat' : 'Overland Transportation Lane'} · {route.distanceKm}
             </p>
             <h1>{title}</h1>
             <p className="lead">{lead}</p>

@@ -1,20 +1,17 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { JsonLd } from '@/components/JsonLd';
-import { StatsCounter } from '@/components/StatsCounter';
 import { buildBreadcrumbSchema } from '@/lib/schema';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
   path: "/about",
-  title: "Land freight built on precision and trust. | PIM Cargo",
+  title: "Land transportation built on precision and trust. | PIM Cargo",
   description: "From the start, we have run our own fleet, coordinated dispatch closely, and given every shipment one contact from pickup until delivery.",
   lang: 'en',
   image: "/images/armada-truk-jalan-tol-pim.webp",
   type: "website",
 });
-
-const PAGE_STATS = null;
 
 export default function AboutEnPage() {
   return (
@@ -25,7 +22,7 @@ export default function AboutEnPage() {
     <div>
      <p className="crumb"><Link href="/en">Home</Link> / About</p>
      <p className="eyebrow lt">About PT Permata Indika Mandiri</p>
-     <h1>Land freight built on precision and trust.</h1>
+     <h1>Land transportation built on precision and trust.</h1>
      <p className="lead">From the start, we have run our own fleet, coordinated dispatch closely, and given every shipment one contact from pickup until delivery.</p>
     </div>
     <img src="/images/armada-truk-jalan-tol-pim.webp" alt="Freight truck on the highway" width={1200} height={800} fetchPriority="high" decoding="async" />
@@ -36,7 +33,7 @@ export default function AboutEnPage() {
     <div>
      <p className="eyebrow">Who we are</p>
      <h2>A land logistics partner for businesses that cannot afford late shipments without warning.</h2>
-     <p className="lead">PT Permata Indika Mandiri delivers overland freight across Indonesia. We handle box, refrigerated, flatbed and trailer loads, plus dedicated routes for customers on regular schedules.</p>
+     <p className="lead">PT Permata Indika Mandiri delivers overland transportation across Indonesia. We handle box, refrigerated, flatbed and trailer loads, plus dedicated routes for customers on regular schedules.</p>
      <p>Every shipment is tracked from the start. If something goes wrong on the road, we tell you first, explain why, and share the latest ETA.</p>
     </div>
     <dl className="facts">
@@ -46,7 +43,7 @@ export default function AboutEnPage() {
      </div>
      <div>
       <dt>Services</dt>
-      <dd>Land freight, dedicated, LTL and partial loads</dd>
+      <dd>Land transportation, dedicated, LTL and partial loads</dd>
      </div>
      <div>
       <dt>Coverage</dt>
@@ -70,7 +67,7 @@ export default function AboutEnPage() {
     <div className="vm">
      <div className="dark">
       <h3>Vision</h3>
-      <p>To be Indonesia’s most dependable land freight partner, with punctuality and openness as our core measures.</p>
+      <p>To be Indonesia’s most dependable land transportation partner, with punctuality and openness as our core measures.</p>
      </div>
      <div>
       <h3>Mission</h3>

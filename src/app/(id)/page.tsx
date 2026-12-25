@@ -5,7 +5,6 @@ import { JsonLd } from '@/components/JsonLd';
 import { PopularRoutesSection } from '@/components/PopularRoutesSection';
 import { QuickEstimateForm } from '@/components/QuickEstimateForm';
 import { QuoteForm } from '@/components/QuoteForm';
-import { StatsCounter } from '@/components/StatsCounter';
 import { buildFaqSchema } from '@/lib/schema';
 import { buildPageMetadata } from '@/lib/seo';
 
@@ -17,29 +16,6 @@ export const metadata: Metadata = buildPageMetadata({
   image: "/images/og-pim-cargo.jpg",
   type: "website",
 });
-
-const PAGE_STATS = [
-  {
-    "value": 98,
-    "suffix": "%",
-    "label": "Tepat waktu"
-  },
-  {
-    "value": 240,
-    "suffix": "+",
-    "label": "Armada sendiri"
-  },
-  {
-    "value": 24,
-    "suffix": "/7",
-    "label": "Dispatch siaga"
-  },
-  {
-    "value": 12,
-    "suffix": "M",
-    "label": "Km per tahun"
-  }
-];
 
 export default function HomeIdPage() {
   return (
@@ -78,7 +54,6 @@ export default function HomeIdPage() {
      <Link className="btn" href="/about">Pelajari lebih lanjut tentang kami</Link>
     </div>
    </div>
-   <StatsCounter items={PAGE_STATS} />
    </section>
   <section id="services" className="sec alt">
    <div className="wrap">

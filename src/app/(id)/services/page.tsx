@@ -43,7 +43,7 @@ export default function ServicesIdPage() {
        <h3>Sewa Dump Truck</h3>
        <p>Dump truck CDD dan CDL untuk pekerjaan tanah, angkut dan proyek konstruksi.</p>
        <span>Lihat detail →</span>
-      </div></Link><Link className="scard" href="/box-rental"><img src="/images/sewa-truk-box-tertutup.webp" alt="Sewa Box" width={1200} height={900} loading="lazy" decoding="async" /> 
+      </div></Link><Link className="scard" href="/box-rental"><img src="/images/foto-revisi-box-rental.webp" alt="Truk box untuk Sewa Box" width={1200} height={717} loading="lazy" decoding="async" />
       <div className="b">
        <i>02</i>
        <h3>Sewa Box</h3>

@@ -125,7 +125,7 @@ export default function ArticleFclVsLclIdPage() {
        <h3>Sewa dump truck CDD atau CDL: kelas mana yang cocok untuk proyek Anda?</h3>
        <p>Lokasi sempit atau perjalanan jauh? Volume besar atau siklus pendek? Memilih kelas dump truck yang tepat menghemat waktu dan biaya di lokasi.</p>
        <span>Baca artikel →</span>
-      </div></Link><Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/article-box-rental"><img src="/images/sewa-truk-box-tertutup.webp" alt="Sewa box: kapan bak tertutup adalah pilihan tepat" width={1200} height={900} loading="lazy" decoding="async" /> 
+      </div></Link><Link className="scard item" data-cat="Box Rental" data-text="box rental: when a closed body is the right choice a closed box keeps dry and packaged goods protected on the road. here is how to know if it is the right truck for your load. box rental" href="/article-box-rental"><img src="/images/foto-revisi-box-rental.webp" alt="Sewa box: truk box tertutup untuk barang kering" width={1200} height={717} loading="lazy" decoding="async" />
       <div className="b">
        <i>Sewa Box</i>
        <h3>Sewa box: kapan bak tertutup adalah pilihan tepat</h3>
