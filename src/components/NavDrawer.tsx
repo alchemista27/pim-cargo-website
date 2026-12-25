@@ -1,11 +1,17 @@
 'use client';
 
 import Link from 'next/link';
+import { useEffect, useState } from 'react';
 import { SERVICES_LIST, localizeHref } from '@/data/site';
 import { useSiteUI } from './LangProvider';
 
 export function NavDrawer() {
-  const { lang, closeMenu } = useSiteUI();
+  const { lang, menuOpen, closeMenu } = useSiteUI();
+  const [servicesOpen, setServicesOpen] = useState(false);
+
+  useEffect(() => {
+    if (!menuOpen) setServicesOpen(false);
+  }, [menuOpen]);
   const isId = lang === 'id';
 
   return (
@@ -18,10 +24,20 @@ export function NavDrawer() {
           {isId ? 'Tentang' : 'About'}
         </Link>
         <div className="dd">
-          <Link href={localizeHref('/services', lang)} onClick={closeMenu}>
+          <button
+            type="button"
+            className="services-toggle"
+            aria-expanded={servicesOpen}
+            aria-controls="services-submenu"
+            onClick={() => setServicesOpen((open) => !open)}
+          >
             {isId ? 'Layanan' : 'Services'}
-          </Link>
-          <div className="sub">
+            <span className="services-chevron" aria-hidden="true" />
+          </button>
+          <div className="sub" id="services-submenu" hidden={!servicesOpen}>
+            <Link href={localizeHref('/services', lang)} onClick={closeMenu}>
+              {isId ? 'Semua layanan' : 'All services'}
+            </Link>
             {SERVICES_LIST.map((service) => (
               <Link
                 key={service.href}
